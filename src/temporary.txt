@@ -1,0 +1,31 @@
+<main>
+  <br><br>
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <p class="text-justify">Endless mode! Can you beat the highest scores and become the ultimate champion?<br>
+          Test your skills in this never-ending game and see how far you can go.
+          Keep the lights on and the competition fierce as you strive to reach the top of the leaderboard.
+          Play now and let the endless challenge begin!</p>
+      </div>
+      <div class="col">
+        <br><br>
+        <img src="/images/gamefieldendless.png" width="300" height="300">
+      </div>
+    </div>
+    <br><br><br>
+    <div class="row">
+      <div class="col">
+        <br>
+        <img src="/images/gamefieldprogressive1.png" width="300" height="300">
+      </div>
+      <div class="col">
+        <p class="text-justify">Progressive Mode! Solve the puzzle and watch the game board grow.
+          With each level you pass, the algorithm generates a more challenging board.
+          Can you keep up with the increasing difficulty?
+          Test your skills and see how far you can go in this addictive and exciting game mode.
+          Play now and let the challenge begin!</p>
+      </div>
+    </div>
+  </div>
+</main>

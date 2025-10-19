@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Who turned the lights?</title>
+    <meta charset="UTF-8">
+    <title>Login</title>
+</head>
+<style>
+    .container {
+        background-color: #36393f;
+        border-radius: 10px;
+        padding: 20px;
+        margin: auto;
+        width: 50%;
+        max-width: 320px;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    body {
+        background-color: #2f3136;
+        color: #FFFFFF;
+        font-family: "Comic Sans MS";
+    }
+
+    h1 {
+        color: #ffffff;
+        font-size: 36px;
+        font-weight: normal;
+        margin-bottom: 32px;
+        text-align: center;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 32px;
+    }
+
+    label {
+        color: #ffffff;
+        font-size: 20px;
+        margin-bottom: 8px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+    }
+
+    input {
+        background-color: #40444b;
+        border: none;
+        border-radius: 5px;
+        color: #ffffff;
+        font-size: 18px;
+        height: 36px;
+        margin-bottom: 16px;
+        padding: 8px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+        width: 300px;
+    }
+
+    button[type=submit] {
+        background-color: #7289da;
+        border: none;
+        border-radius: 5px;
+        color: #ffffff;
+        cursor: pointer;
+        font-size: 20px;
+        height: 40px;
+        margin-top: 16px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+        transition: background-color 0.2s ease;
+        width: 150px;
+    }
+
+    button[type=submit]:hover {
+        background-color: #677bc4;
+        transition: background-color 0.2s ease;
+    }
+
+</style>
+<script>
+    setInterval(() => {
+        const lightImage = document.querySelector("#light-image");
+        if (lightImage.src.endsWith("/images/light-off-image.png")) {
+            lightImage.src = "/images/light-on-image.png";
+        } else {
+            lightImage.src = "/images/light-off-image.png";
+        }
+    }, 2000);
+</script>
+</head>
+<body>
+<br><br>
+<br><br>
+<br><br>
+<form th:action="@{/login}" method="post" class="container">
+    <div id="light-switch">
+        <img id="light-image" src="/images/light-off-image.png" width="50">
+    </div>
+    <div>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+    </div>
+
+    <div>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+    </div>
+
+    <button type="submit">Login</button>
+
+    <div >
+        <br>
+        <span><a th:href="@{/register}">Don't have an account? Sign up here</a></span>
+        <span><a th:href="@{/main}">Continue without signing</a></span>
+    </div>
+
+</form>
+</body>
+
+</html>
